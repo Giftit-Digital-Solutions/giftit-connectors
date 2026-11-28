@@ -16,10 +16,9 @@ Guide: <https://app.giftitapp.co/docs/dynamics>
 | `Giftit.Commerce.PaymentProcessor.dll` | Dynamics 365 Commerce | Commerce headquarters. It adds the payment connector `GIFTIT`. |
 | `giftit-ax2012-pos.zip` | Dynamics AX 2012 Retail POS | Each till. The zip contains the plug-in, the setup tool and the setup guide. |
 
-The current files are **test builds**. No till has run them yet. Giftit tests
-them with the IT team of each merchant: send an email to
-[engineering@giftitapp.co](mailto:engineering@giftitapp.co) before you
-install them, and use a sandbox key first.
+Start with a sandbox key. If you need help while you integrate, send an email
+to [engineering@giftitapp.co](mailto:engineering@giftitapp.co) and tell us
+your product and its version.
 
 ## Check a download
 
