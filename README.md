@@ -24,9 +24,11 @@ your product and its version.
 
 - Each release has a `SHA256SUMS.txt`. In PowerShell:
   `Get-FileHash .\<file> -Algorithm SHA256`
-- Every `.exe` and `.dll` is code-signed by **One Human Labs LLC**, the
-  company that makes Giftit. In PowerShell:
-  `Get-AuthenticodeSignature .\<file>` must show `Valid`.
+- Giftit Digital Solutions makes these files. Every `.exe` and `.dll` is
+  code-signed with the certificate of **One Human Labs LLC**, so that you
+  can verify a file and match its signer. In PowerShell:
+  `Get-AuthenticodeSignature .\<file>` must show `Valid` and the signer
+  `One Human Labs LLC`.
 
 ## License
 
