@@ -20,11 +20,38 @@ Start with a sandbox key. If you need help while you integrate, send an email
 to [engineering@giftitapp.co](mailto:engineering@giftitapp.co) and tell us
 your product and its version.
 
+## Magento 2
+
+Guide: <https://app.giftitapp.co/docs/magento>
+
+| File | What |
+|---|---|
+| `giftit-module-giftcard-<version>.zip` | The module `giftit/module-giftcard` for Magento Open Source and Adobe Commerce. |
+| `giftit-module-giftcard-hyva-checkout-<version>.zip` | The package for a Hyvä Checkout store. Install it after the module. |
+
+Put the zip, not unzipped, in a folder on the Magento server. Then, from the
+Magento root:
+
+```sh
+composer config repositories.giftit artifact /path/to/that/folder
+composer require giftit/module-giftcard:^1.0
+```
+
+The guide has the full steps.
+
+## Java POS systems
+
+Guide: <https://app.giftitapp.co/docs/pos>
+
+| File | What |
+|---|---|
+| `giftit-pos-client-<version>-all.jar` | The Giftit client library for a Java till (Java 11 or newer). One jar with no other dependency: add it to the classpath of your POS. |
+
 ## Check a download
 
-- Each release has a `SHA256SUMS.txt`. In PowerShell:
+- Each release has a `SHA256SUMS` file. In PowerShell:
   `Get-FileHash .\<file> -Algorithm SHA256`
-- Giftit Digital Solutions makes these files. Every `.exe` and `.dll` is
+- Giftit Digital Solutions makes these files. Every Windows `.exe` and `.dll` is
   code-signed with the certificate of **One Human Labs LLC**, so that you
   can verify a file and match its signer. In PowerShell:
   `Get-AuthenticodeSignature .\<file>` must show `Valid` and the signer
